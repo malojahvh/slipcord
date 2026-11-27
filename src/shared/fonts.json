@@ -1,0 +1,92 @@
+[
+  {
+    "id": "inter",
+    "title": "Inter",
+    "variable": true,
+    "files": {
+      "latin": "inter-latin.woff2",
+      "cyrillic": "inter-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "manrope",
+    "title": "Manrope",
+    "variable": true,
+    "files": {
+      "latin": "manrope-latin.woff2",
+      "cyrillic": "manrope-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "nunito",
+    "title": "Nunito",
+    "variable": true,
+    "files": {
+      "latin": "nunito-latin.woff2",
+      "cyrillic": "nunito-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "rubik",
+    "title": "Rubik",
+    "variable": true,
+    "files": {
+      "latin": "rubik-latin.woff2",
+      "cyrillic": "rubik-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "montserrat",
+    "title": "Montserrat",
+    "variable": true,
+    "files": {
+      "latin": "montserrat-latin.woff2",
+      "cyrillic": "montserrat-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "comfortaa",
+    "title": "Comfortaa",
+    "variable": true,
+    "files": {
+      "latin": "comfortaa-latin.woff2",
+      "cyrillic": "comfortaa-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "unbounded",
+    "title": "Unbounded",
+    "variable": true,
+    "files": {
+      "latin": "unbounded-latin.woff2",
+      "cyrillic": "unbounded-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "jetbrains-mono",
+    "title": "JetBrains Mono",
+    "variable": true,
+    "files": {
+      "latin": "jetbrains-mono-latin.woff2",
+      "cyrillic": "jetbrains-mono-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "pixelify",
+    "title": "Pixelify Sans (пиксельный)",
+    "variable": true,
+    "files": {
+      "latin": "pixelify-latin.woff2",
+      "cyrillic": "pixelify-cyrillic.woff2"
+    }
+  },
+  {
+    "id": "press-start",
+    "title": "Press Start 2P (8-бит)",
+    "variable": false,
+    "files": {
+      "latin": "press-start-latin.woff2",
+      "cyrillic": "press-start-cyrillic.woff2"
+    }
+  }
+]

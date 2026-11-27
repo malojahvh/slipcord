@@ -1,0 +1,5 @@
+All fonts in this folder are licensed under the SIL Open Font License 1.1
+(https://openfontlicense.org). Files come from Fontsource (https://fontsource.org).
+
+Inter, Manrope, Nunito, Rubik, Montserrat, Comfortaa, Unbounded, JetBrains Mono,
+Pixelify Sans, Press Start 2P — copyright their respective authors.

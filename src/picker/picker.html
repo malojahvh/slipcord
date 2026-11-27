@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src data:">
+<title>Демонстрация экрана</title>
+<style>
+  :root { color-scheme: dark; --acc: #7c6cff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #15161a; color: #e8e8ee; font: 14px/1.4 "Segoe UI", system-ui, sans-serif; overflow: hidden; user-select: none; }
+  header { height: 44px; display: flex; align-items: center; padding: 0 16px; -webkit-app-region: drag; border-bottom: 1px solid #ffffff12; }
+  header h1 { font-size: 15px; font-weight: 600; margin: 0; flex: 1; }
+  .tabs { display: flex; gap: 6px; -webkit-app-region: no-drag; }
+  .tab { background: transparent; color: #aab; border: 0; padding: 6px 12px; border-radius: 8px; cursor: pointer; font: inherit; transition: transform .15s ease, opacity .15s ease; }
+  .tab:hover { transform: translateY(-1px); }
+  .tab.on { background: #ffffff14; color: #fff; }
+  main { height: calc(100% - 44px - 60px); overflow-y: auto; overflow-x: hidden; padding: 14px; display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-content: start; }
+  .src { min-width: 0; background: #1e2026; border: 2px solid transparent; border-radius: 12px; padding: 8px; cursor: pointer; transition: transform .18s cubic-bezier(.2,.8,.2,1); will-change: transform; animation: in .25s cubic-bezier(.2,.8,.2,1) both; }
+  .src:hover { transform: translateY(-2px) scale(1.015); }
+  .src.sel { border-color: var(--acc); }
+  .src img.t { width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #0c0d10; border-radius: 8px; display: block; }
+  .src .n { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .src .n img { width: 16px; height: 16px; }
+  footer { height: 60px; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-top: 1px solid #ffffff12; }
+  footer label { flex: 1; display: flex; align-items: center; gap: 8px; color: #ccd; }
+  button.b { border: 0; border-radius: 8px; padding: 8px 18px; font: inherit; cursor: pointer; transition: transform .15s ease, opacity .15s; }
+  button.b:hover { transform: translateY(-1px); }
+  button.b:disabled { opacity: .4; transform: none; cursor: default; }
+  .go { background: var(--acc); color: #fff; }
+  .cancel { background: #ffffff14; color: #dde; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<header><h1>Что показать?</h1><div class="tabs"><button class="tab on" data-k="screen">Экраны</button><button class="tab" data-k="window">Окна</button></div></header>
+<main id="list"></main>
+<footer>
+  <label><input type="checkbox" id="audio"> Транслировать звук системы</label>
+  <button class="b cancel" id="cancel">Отмена</button>
+  <button class="b go" id="go" disabled>Показать</button>
+</footer>
+<script src="picker.js"></script>
+</body>
+</html>

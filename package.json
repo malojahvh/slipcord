@@ -1,0 +1,64 @@
+{
+  "name": "slipcord",
+  "productName": "Slipcord",
+  "version": "1.3.0",
+  "description": "Slipcord — красивый клиент для Discord под Windows: фон, стекло, анимации, темы",
+  "author": "malojajjj",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "start": "node scripts/build.mjs && electron .",
+    "dev": "node scripts/build.mjs --dev && electron . --mdc-dev",
+    "icon": "node scripts/make-logo.mjs && electron scripts/render-svg.cjs build/logo/icon.svg build/icon.png 512",
+    "dist": "node scripts/build.mjs && electron-builder --win nsis"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malojahvh/slipcord.git"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.6.11",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "build": {
+    "appId": "uno.slipstream.slipcord",
+    "productName": "Slipcord",
+    "copyright": "malojajjj",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Slipcord",
+      "artifactName": "Slipcord-Setup-${version}.exe"
+    }
+  }
+}
